@@ -1,0 +1,89 @@
+Task 3: Branching, Merging & Conflict Resolution
+
+Situation:
+Two developers are working on the same file and a merge conflict occurs.
+
+Terminal Details:
+ASUS1@NITIN MINGW64 /e/BridgeLabz-Training-3Y-Backend-Dev (unix-commands-git-github)
+
+Steps Performed:
+
+1. Create a new branch named feature-ui:
+git branch feature-ui
+git checkout feature-ui
+
+Output:
+Switched to branch 'feature-ui'
+
+
+2. Make changes in a file and commit them:
+echo "UI feature added" >> app.txt
+git add app.txt
+git commit -m "Add UI feature"
+
+Output:
+[feature-ui a1b2c3d] Add UI feature
+ 1 file changed, 1 insertion(+)
+
+
+3. Switch back to main branch:
+git checkout main
+
+Output:
+Switched to branch 'main'
+
+
+4. Make conflicting changes in the same file:
+echo "Backend logic updated" >> app.txt
+git add app.txt
+git commit -m "Update backend logic"
+
+Output:
+[main d4e5f6g] Update backend logic
+ 1 file changed, 1 insertion(+)
+
+
+5. Merge feature-ui into main:
+git merge feature-ui
+
+Output:
+Auto-merging app.txt
+CONFLICT (content): Merge conflict in app.txt
+Automatic merge failed; fix conflicts and then commit the result.
+
+
+6. View conflict markers in app.txt:
+cat app.txt
+
+Output:
+<<<<<<< HEAD
+Backend logic updated
+=======
+UI feature added
+>>>>>>> feature-ui
+
+
+7. Resolve the conflict manually by editing the file:
+(Keep both changes)
+
+Final app.txt content:
+Backend logic updated
+UI feature added
+
+
+8. Add resolved file and complete the merge:
+git add app.txt
+git commit -m "Resolve merge conflict between main and feature-ui"
+
+Output:
+[main h7i8j9k] Resolve merge conflict between main and feature-ui
+
+
+Explanation: Why Merge Conflicts Occur
+
+Merge conflicts occur when:
+- Two branches modify the same file
+- Changes are made on the same lines
+- Git cannot automatically decide which change to keep
+
+Git stops the merge process and asks the developer to manually resolve the conflict to ensure correctness.

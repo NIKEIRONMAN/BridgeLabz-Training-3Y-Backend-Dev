@@ -1,0 +1,44 @@
+Assignment 2: Branching and Merging
+
+Terminal Details:
+ASUS1@NITIN MINGW64 /e/BridgeLabz-Training-3Y-Backend-Dev (unix-commands-git-github)
+
+Steps Performed:
+
+1. Create a new branch called feature:
+git branch feature
+git checkout feature
+
+Output:
+Switched to branch 'feature'
+
+
+2. Add new files in the feature branch:
+echo "Feature implementation" > feature.txt
+git add feature.txt
+git commit -m "Add feature file"
+
+Output:
+[feature a7b8c9d] Add feature file
+
+
+3. Switch back to main branch:
+git checkout main
+
+Output:
+Switched to branch 'main'
+
+
+4. Merge feature branch into main:
+git merge feature
+
+Output:
+Fast-forward
+ feature.txt | 1 +
+
+
+5. Delete the feature branch:
+git branch -d feature
+
+Output:
+Deleted branch feature (was a7b8c9d).

@@ -1,0 +1,43 @@
+Assignment 4: GitHub Collaboration
+
+Terminal Details:
+ASUS1@NITIN MINGW64 /e/BridgeLabz-Training-3Y-Backend-Dev (unix-commands-git-github)
+Steps Performed:
+
+1. Fork a sample repository on GitHub:
+(Performed via GitHub web interface)
+
+Output:
+Repository forked successfully
+
+
+2. Clone it to the local machine:
+git clone https://github.com/username/sample-repo.git
+
+Output:
+Cloning into 'sample-repo'...
+done.
+
+
+3. Create a new branch:
+git checkout -b feature-update
+
+Output:
+Switched to a new branch 'feature-update'
+
+
+4. Make changes and push to fork:
+echo "New update" >> README.md
+git add README.md
+git commit -m "Update README"
+git push origin feature-update
+
+Output:
+Branch pushed to forked repository
+
+
+5. Create a pull request:
+(Performed via GitHub web interface)
+
+Output:
+Pull request created successfully

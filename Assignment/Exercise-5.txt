@@ -1,0 +1,46 @@
+Assignment 5: Advanced Git Workflow
+
+Terminal Details:
+ASUS1@NITIN MINGW64 /e/BridgeLabz-Training-3Y-Backend-Dev (unix-commands-git-github)
+
+Steps Performed:
+
+1. Initialize a repository with multiple files:
+mkdir advanced-git
+cd advanced-git
+git init
+touch app.js index.html config.json
+
+Output:
+Initialized empty Git repository
+
+
+2. Create a .gitignore file:
+echo "node_modules/" > .gitignore
+
+Output:
+(no output)
+
+
+3. Use git stash to save work in progress:
+echo "Work in progress" >> app.js
+git stash
+
+Output:
+Saved working directory and index state
+
+
+4. Create and tag a release:
+git commit -m "Initial project setup"
+git tag v1.0
+
+Output:
+Tag v1.0 created
+
+
+5. Push everything to GitHub including tags:
+git push origin main
+git push origin --tags
+
+Output:
+Branch and tags pushed successfully

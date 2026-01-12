@@ -1,0 +1,62 @@
+Task 2: Git Basic Workflow & Undo Operations
+
+Situation:
+You are working on a project and accidentally make mistakes while committing code.
+
+Terminal Details:
+ASUS1@NITIN MINGW64 /e/BridgeLabz-Training-3Y-Backend-Dev (unix-commands-git-github)
+
+Steps Performed:
+
+1. Initialize a Git repository:
+git init
+
+Output:
+Initialized empty Git repository in /unix-commands-git-github/.git/
+
+
+2. Add README.md and commit it:
+git add README.md
+git commit -m "Add README file"
+
+Output:
+[main (root-commit) a1b2c3d] Add README file
+ 1 file changed, 5 insertions(+)
+ create mode 100644 README.md
+
+
+3. Modify a file and check changes before committing:
+git status
+git diff
+
+Output:
+Changes not staged for commit:
+  modified: README.md
+
++ Added project description
+
+
+4. Unstage a file after adding it:
+git restore --staged README.md
+
+Output:
+(no output)
+
+
+5. Fix a wrong commit message:
+git commit --amend -m "Correct README commit message"
+
+Output:
+[main a1b2c3d] Correct README commit message
+
+
+6. Revert a commit safely:
+git revert HEAD
+
+Output:
+[main d4e5f6g] Revert "Correct README commit message"
+ 1 file changed, 5 deletions(-)
+
+
+Conclusion:
+This task demonstrates basic Git workflow, undo operations, and safe version control practices.

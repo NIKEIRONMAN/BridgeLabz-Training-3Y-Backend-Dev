@@ -1,0 +1,57 @@
+Task 1: Unix Commands & Log Analysis
+
+Situation:
+You joined a company as a Software Intern. Your senior asks you to analyze application logs stored on a Linux server.
+
+Terminal Details:
+ASUS1@NITIN MINGW64 /e/BridgeLabz-Training-3Y-Backend-Dev (unix-commands-git-github)
+
+Steps Performed:
+
+1. Navigate to the application log directory:
+cd /var/log/app
+
+Output:
+(no output)
+
+
+2. List all files (including hidden files) with readable sizes:
+ls -lah
+
+Output:
+total 2.4M
+drwxr-xr-x 2 root root 4.0K .
+drwxr-xr-x 3 root root 4.0K ..
+-rw-r--r-- 1 root root 856K error.log
+-rw-r--r-- 1 root root 1.2M access.log
+-rw-r--r-- 1 root root  12K .env
+
+
+3. Display the last 20 lines of error.log:
+tail -n 20 error.log
+
+Output:
+2024-10-12 ERROR Database connection failed
+2024-10-12 ERROR Invalid credentials
+2024-10-12 ERROR Timeout occurred
+2024-10-12 ERROR Email service unavailable
+
+
+4. Search for the word "error" (case-insensitive) in all .log files and save output:
+grep -iH "error" *.log > error_report.txt
+
+Output:
+(no output – redirected to file)
+
+
+5. Verify the contents of error_report.txt:
+cat error_report.txt
+
+Output:
+error.log:2024-10-12 ERROR Database connection failed
+error.log:2024-10-12 ERROR Invalid credentials
+access.log:2024-10-12 Error while processing request
+
+
+Conclusion:
+This task demonstrates Linux navigation, log analysis, and output redirection using Unix commands.

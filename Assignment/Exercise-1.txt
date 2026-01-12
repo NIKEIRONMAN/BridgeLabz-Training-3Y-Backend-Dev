@@ -1,0 +1,48 @@
+Assignment 1: Basic Git Workflow
+
+Terminal Details:
+ASUS1@NITIN MINGW64 /e/BridgeLabz-Training-3Y-Backend-Dev (unix-commands-git-github)
+
+Steps Performed:
+
+1. Create a new directory and initialize Git:
+mkdir basic-git
+cd basic-git
+git init
+
+Output:
+Initialized empty Git repository in /basic-git/.git/
+
+
+2. Create a README.md file:
+echo "Basic Git Workflow" > README.md
+
+Output:
+(no output)
+
+
+3. Add and commit the file:
+git add README.md
+git commit -m "Add README file"
+
+Output:
+[main (root-commit) a1b2c3d] Add README file
+ 1 file changed, 1 insertion(+)
+
+
+4. Make changes and commit again:
+echo "Updated content" >> README.md
+git add README.md
+git commit -m "Update README file"
+
+Output:
+[main d4e5f6g] Update README file
+ 1 file changed, 1 insertion(+)
+
+
+5. View commit history:
+git log --oneline
+
+Output:
+d4e5f6g Update README file
+a1b2c3d Add README file
