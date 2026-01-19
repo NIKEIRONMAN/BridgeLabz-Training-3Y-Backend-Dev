@@ -2,10 +2,10 @@
   "name": "bridgelabz-training-3y-backend-dev",
   "version": "1.0.0",
   "description": "",
-  "main": "server.js",
+  "main": "task.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "start": "node task.js",
+    "dev": "nodemon task.js"
   },
   "repository": {
     "type": "git",
@@ -17,5 +17,9 @@
   "bugs": {
     "url": "https://github.com/NIKEIRONMAN/BridgeLabz-Training-3Y-Backend-Dev/issues"
   },
-  "homepage": "https://github.com/NIKEIRONMAN/BridgeLabz-Training-3Y-Backend-Dev#readme"
+  "homepage": "https://github.com/NIKEIRONMAN/BridgeLabz-Training-3Y-Backend-Dev#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  }
 }
