@@ -1,6 +1,7 @@
 const http = require('http');
 const url = require('url');
 const fs = require('fs');
+// CREATE HTTP SERVER
 
 const server = http.createServer((req, res) => {
   const parsedUrl = url.parse(req.url, true);
