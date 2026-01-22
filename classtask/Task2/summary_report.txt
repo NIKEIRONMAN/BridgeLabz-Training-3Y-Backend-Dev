@@ -1,0 +1,7 @@
+
+Log File Analysis Report
+------------------------
+Total Lines   : 6
+INFO Count    : 3
+WARNING Count : 1
+ERROR Count   : 2
