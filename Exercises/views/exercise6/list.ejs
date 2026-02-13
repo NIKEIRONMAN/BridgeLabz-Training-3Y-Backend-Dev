@@ -1,0 +1,11 @@
+<%- include('../partials/header') %>
+
+<h2>Blog Posts</h2>
+<a href="/exercise6/blog/new">Create New Post</a>
+<ul>
+  <% posts.forEach(function(p){ %>
+    <li><a href="/exercise6/blog/<%= p.id %>"><%= p.title %></a></li>
+  <% }) %>
+</ul>
+
+<%- include('../partials/footer') %>

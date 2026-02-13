@@ -1,0 +1,18 @@
+<%- include('../partials/header') %>
+
+<h2>New Post</h2>
+<form method="post" action="/exercise6/blog">
+  <div>
+    <label>Title</label><br>
+    <input name="title" required>
+  </div>
+  <div>
+    <label>Content</label><br>
+    <textarea name="content" required></textarea>
+  </div>
+  <div style="margin-top:8px">
+    <button type="submit">Create</button>
+  </div>
+</form>
+
+<%- include('../partials/footer') %>

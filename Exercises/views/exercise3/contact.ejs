@@ -1,0 +1,22 @@
+<%- include('../partials/header') %>
+
+<h2>Contact Us</h2>
+<form method="post" action="/exercise3/contact">
+  <div>
+    <label>Name</label><br>
+    <input name="name" required>
+  </div>
+  <div>
+    <label>Email</label><br>
+    <input name="email" type="email" required>
+  </div>
+  <div>
+    <label>Message</label><br>
+    <textarea name="message" required></textarea>
+  </div>
+  <div style="margin-top:8px">
+    <button type="submit">Send</button>
+  </div>
+</form>
+
+<%- include('../partials/footer') %>

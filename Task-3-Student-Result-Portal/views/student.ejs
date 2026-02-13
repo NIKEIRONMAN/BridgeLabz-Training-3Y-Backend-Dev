@@ -1,0 +1,11 @@
+<%- include('partials/header') %>
+
+<h2>Student Result</h2>
+<p><strong>ID:</strong> <%= student.id %></p>
+<p><strong>Name:</strong> <%= student.name %></p>
+<p><strong>Marks:</strong> <%= student.marks %></p>
+<p><strong>Result:</strong> <span class="<%= student.marks >= 40 ? 'pass' : 'fail' %>"><%= student.marks >= 40 ? 'Pass' : 'Fail' %></span></p>
+
+<a href="/students">Back to list</a>
+
+<%- include('partials/footer') %>

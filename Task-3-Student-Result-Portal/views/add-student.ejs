@@ -1,0 +1,18 @@
+<%- include('partials/header') %>
+
+<h2>Add Student</h2>
+<form method="post" action="/add-student">
+  <div>
+    <label>Name</label><br>
+    <input name="name" required>
+  </div>
+  <div>
+    <label>Marks</label><br>
+    <input name="marks" type="number" min="0" max="100" required>
+  </div>
+  <div style="margin-top:8px">
+    <button type="submit">Add Student</button>
+  </div>
+</form>
+
+<%- include('partials/footer') %>

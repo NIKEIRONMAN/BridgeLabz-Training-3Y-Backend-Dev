@@ -1,0 +1,13 @@
+<%- include('../partials/header') %>
+
+<h2>Photo Gallery</h2>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+  <% images.forEach(function(img){ %>
+    <div style="width:200px">
+      <img src="/images/<%= img %>" alt="<%= img %>" style="width:100%">
+      <div><%= img %></div>
+    </div>
+  <% }) %>
+</div>
+
+<%- include('../partials/footer') %>
